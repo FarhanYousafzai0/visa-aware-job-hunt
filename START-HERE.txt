@@ -1,0 +1,69 @@
+VISA-AWARE JOB HUNT - START HERE
+================================
+
+What it does: give it your CV, and it finds matching jobs in the US, UK, Ireland, Germany
+and the Netherlands, checks visa sponsorship, writes a tailored CV for each job and tracks
+your applications.
+
+You need: your CV (PDF, Word or text) and one AI app from the list below.
+
+
+OPTION A: CLAUDE APP (easiest)
+------------------------------
+1. Open Claude, go to Settings, and find Skills (it may be under Capabilities).
+2. Upload this zip file as a skill. Don't unzip it first.
+   If you can't see a Skills option, your plan may not include it. Use option B or C.
+3. Start a new chat, attach your CV, and paste this prompt:
+
+   Use the visa-aware-job-hunt skill. Here is my CV. Set up my profile,
+   then find me the 5 best jobs I can realistically apply to.
+
+
+OPTION B: CLAUDE CODE
+---------------------
+1. Run: npx skills add FarhanYousafzai0/visa-aware-job-hunt
+   (needs Node.js). Or unzip this file to get the visa-aware-job-hunt folder.
+2. Move that folder into:
+      Mac or Linux:  ~/.claude/skills/
+      Windows:       C:\Users\YOUR-NAME\.claude\skills\
+3. Put your CV in any project folder, open Claude Code there, and paste:
+
+   Use the visa-aware-job-hunt skill. My CV is in this folder. Set up my
+   profile, then find me the 5 best jobs I can realistically apply to.
+
+
+OPTION C: CODEX, CURSOR OR ANOTHER AI AGENT
+-------------------------------------------
+1. Unzip this file into your project folder, next to your CV.
+2. Paste this prompt:
+
+   Read visa-aware-job-hunt/SKILL.md and follow it step by step.
+   My CV is in this folder. Set up my profile, then find me the 5 best
+   jobs I can realistically apply to.
+
+
+AFTER SETUP: PROMPTS YOU CAN USE ANY DAY
+----------------------------------------
+   Find me new jobs.
+   Make a CV and cover letter for jobs 1 and 3.
+   Help me apply to job 1. I will press Submit myself.
+   Check my email for job replies and update my tracker.
+   Prepare me for my interview with [company].
+
+
+OPTIONAL, BUT MAKES IT BETTER
+-----------------------------
+- Python 3.9 or newer: runs the job scoring and CV checks. Without it, the AI does the
+  checks by hand, which is slower.
+- Claude in Chrome (browser extension): lets the AI fill in application forms.
+- Google Sheets connected: keeps your job tracker online.
+- Gmail connected: lets the AI check replies from employers.
+
+
+IMPORTANT
+---------
+- It never invents experience. Check every CV before you send it anyway.
+- You press Submit yourself, unless you turn on auto-apply and approve each job.
+- It does not automate LinkedIn or Facebook. Paste those job posts into the chat instead.
+- Visa notes are information, not legal advice. Check the official links it gives you.
+- Your CV and profile hold personal details. Don't share them publicly.
